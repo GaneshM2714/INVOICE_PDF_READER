@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "src",
+    "outDir": "dist",
+
+    // Environment Settings for modern Node.js ESM
+    "module": "nodenext",
+    "target": "esnext",
+    "lib": ["esnext"],
+    "types": ["node"], // Explicitly include Node.js types
+
+    // Output settings for a library
+    "declaration": true,
+    "sourceMap": true,
+
+    // Recommended modern options
+    "strict": true,
+    "verbatimModuleSyntax": true, // A modern replacement for esModuleInterop and others
+    "skipLibCheck": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true
+  },
+  "include": ["src/**/*"] ,// Ensure TS only looks in your source directory
+  "ts-node": {
+    "esm": true
+  }
+}

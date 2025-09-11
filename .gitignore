@@ -1,0 +1,54 @@
+# =========================================
+# Dependencies
+# =========================================
+# Ignore all local node modules folders.
+/node_modules
+.pnp
+.pnp.js
+
+# =========================================
+# Build, Cache, and Output
+# =========================================
+# Ignore build outputs from Next.js, TypeScript, etc.
+.next/
+.vercel/
+.turbo/
+build/
+dist/
+out/
+
+# Ignore test coverage reports.
+coverage/
+
+# =========================================
+# Environment Variables
+# =========================================
+# Ignore all environment files, but DO commit the example template.
+.env*
+!.env.example
+
+# =========================================
+# Logs
+# =========================================
+# Ignore log files from various tools.
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================
+# IDE & OS Specific
+# =========================================
+# Ignore editor and operating system files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================================
+# Miscellaneous
+# =========================================
+# Ignore sensitive files like private keys.
+*.pem

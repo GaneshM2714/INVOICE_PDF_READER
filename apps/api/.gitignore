@@ -1,0 +1,17 @@
+# =========================================
+# NODE.JS / TYPESCRIPT API
+# =========================================
+
+# Compiled TypeScript files
+/dist/
+
+# Node modules (redundant if in root, but good practice)
+/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
